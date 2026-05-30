@@ -6,5 +6,6 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "aiohttp>=3.13.3",
+    "geocoder>=1.38.1",
     "ollama>=0.6.1",
 ]
